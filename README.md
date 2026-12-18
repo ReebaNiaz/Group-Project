@@ -1,2 +1,4 @@
-This is our first project on github
+# Group Project
+This is our first project on Github
+
 
